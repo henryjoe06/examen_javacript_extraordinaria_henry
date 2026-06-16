@@ -1,0 +1,189 @@
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: gray;
+  color: #333;
+  line-height: 1.6;
+}
+
+.cv {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  color: #111;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 60px 50px;
+  background-color: #f7f5f0;
+  gap: 40px;
+}
+
+.foto {
+  width: 160px;
+  height: 160px;
+  border-radius: 500px;
+  background-color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info .puesto {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.info h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.boton {
+  background-color: #00a8b5;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.contenido {
+  display: flex;
+  padding: 50px;
+  gap: 60px;
+}
+
+.lateral {
+  width: 35%;
+}
+
+.principal {
+  width: 65%;
+}
+
+.bloque {
+  margin-bottom: 40px;
+}
+
+.bloque h3 {
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  color: #998060;
+  margin-bottom: 15px;
+}
+
+.bloque ul {
+  list-style: none;
+}
+
+.bloque ul li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.div {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.strong {
+  color: #111;
+}
+
+.bloque a {
+  color: #00a8b5;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.seccion {
+  margin-bottom: 40px;
+}
+
+.seccion h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.seccion p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.linea {
+  border: none;
+  height: 3px;
+  background-color: #00a8b5;
+  width: 40px;
+  margin: 30px 0;
+}
+
+.trabajo {
+  margin-bottom: 25px;
+}
+
+.header2 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.trabajo .titulo {
+  color: #111;
+}
+
+.trabajo .fecha {
+  color: #777;
+}
+
+.pie {
+  background-color: #f7f5f0;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.pie h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.pie p {
+  font-size: 1rem;
+  color: #00a8b5;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.redes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icono {
+  width: 30px;
+  height: 30px;
+  background-color: #00a8b5;
+}
